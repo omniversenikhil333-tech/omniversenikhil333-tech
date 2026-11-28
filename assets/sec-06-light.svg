@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" fill="none" role="img" aria-label="06 — Say hello">
+<title>06 — Say hello</title>
+<style>
+.serif{font-family:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'SF Mono',SFMono-Regular,ui-monospace,Menlo,Monaco,Consolas,'Liberation Mono',monospace}
+.it{font-style:italic}
+@keyframes driftA{0%,100%{transform:translate(0,0)}50%{transform:translate(46px,-28px)}}
+@keyframes driftB{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,24px)}}
+@keyframes driftC{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,28px)}}
+.da{animation:driftA 16s ease-in-out infinite}
+.db{animation:driftB 19s ease-in-out infinite}
+.dc{animation:driftC 23s ease-in-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.rise{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+.nudge{animation:nudge 2.2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.3}}
+.tw{animation:tw 3s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.float{animation:float 7s ease-in-out infinite}
+@keyframes shadow{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.86);opacity:.6}}
+.shadow{animation:shadow 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="clip"><rect width="1200" height="120" rx="28"/></clipPath><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F5F2FF"/></linearGradient><linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#8B7CF6" stop-opacity="0"/><stop offset=".5" stop-color="#8B7CF6" stop-opacity=".55"/><stop offset="1" stop-color="#8B7CF6" stop-opacity="0"/></linearGradient><linearGradient id="ink" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#7C6CF2"/><stop offset=".5" stop-color="#D65A9E"/><stop offset="1" stop-color="#DD7443"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;.7 0;0 0" dur="10s" repeatCount="indefinite"/></linearGradient><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1E1A38" fill-opacity=".09"/></pattern><radialGradient id="fade" cx=".5" cy=".35" r=".75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="dotmask"><rect width="1200" height="120" fill="url(#fade)"/></mask><radialGradient id="o-lav"><stop offset="0" stop-color="#C4B5FD" stop-opacity="0.6"/><stop offset=".55" stop-color="#C4B5FD" stop-opacity="0.210"/><stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/></radialGradient><radialGradient id="o-pink"><stop offset="0" stop-color="#FBCFE8" stop-opacity="0.7"/><stop offset=".55" stop-color="#FBCFE8" stop-opacity="0.245"/><stop offset="1" stop-color="#FBCFE8" stop-opacity="0"/></radialGradient><radialGradient id="o-mint"><stop offset="0" stop-color="#99F6E4" stop-opacity="0.5"/><stop offset=".55" stop-color="#99F6E4" stop-opacity="0.175"/><stop offset="1" stop-color="#99F6E4" stop-opacity="0"/></radialGradient><radialGradient id="o-sky"><stop offset="0" stop-color="#BAE6FD" stop-opacity="0.7"/><stop offset=".55" stop-color="#BAE6FD" stop-opacity="0.245"/><stop offset="1" stop-color="#BAE6FD" stop-opacity="0"/></radialGradient><radialGradient id="o-peach"><stop offset="0" stop-color="#FED7AA" stop-opacity="0.6"/><stop offset=".55" stop-color="#FED7AA" stop-opacity="0.210"/><stop offset="1" stop-color="#FED7AA" stop-opacity="0"/></radialGradient><linearGradient id="trail" gradientUnits="userSpaceOnUse" x1="560" y1="0" x2="1196" y2="0"><stop offset="0" stop-color="#7C6CF2" stop-opacity=".6"/><stop offset="1" stop-color="#D65A9E" stop-opacity="0"/></linearGradient></defs>
+<text x="4.0" y="86.0" class="serif" font-size="66" fill="url(#ink)" letter-spacing="-2">06</text>
+<line x1="112" y1="38" x2="112" y2="96" stroke="#E4DEFA" stroke-width="1.5"/>
+<text x="136.0" y="68.0" class="serif" font-size="36" fill="#1E1A38">Say hello</text>
+<text x="138.0" y="98.0" class="mono" font-size="15" fill="#5D5980">// open a channel</text>
+<line x1="560" y1="60" x2="1196" y2="60" stroke="url(#trail)" stroke-width="1.2"/>
+<circle cy="60" r="7" fill="#D65A9E" fill-opacity=".18"><animate attributeName="cx" values="560;1100;560" dur="9s" repeatCount="indefinite"/></circle>
+<circle cy="60" r="2.6" fill="#D65A9E"><animate attributeName="cx" values="560;1100;560" dur="9s" repeatCount="indefinite"/></circle>
+</svg>
